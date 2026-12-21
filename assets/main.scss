@@ -167,13 +167,6 @@ footer {
 		text-align: center;
 	}
 
-	.link-list .sep {
-		font-size: 0.5em;
-		margin: 0 0.3em;
-		vertical-align: middle;
-		top: -1.5em;
-	}
-
 	li {
 		margin-bottom: 0.2em;
 	  }
@@ -200,4 +193,11 @@ position: absolute;
 left: -1.8em;  // distance from the text
 top: 0.42em;    // adjust to move up or down
 font-size: 0.6em;
+}
+
+.link-list .sep {
+	font-size: 0.5em;
+	margin: 0 0.3em;
+	vertical-align: middle;
+	top: -1.5em;
 }
