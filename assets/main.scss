@@ -152,24 +152,12 @@ footer {
 		text-align: right;
 	}
 
-	main {
-		display: flex;
-		flex-direction: column;
-		line-height: 1.25;
-		gap: 14px;
-		width: min(560px, 90%);
-		margin: 0 auto;
-		box-sizing: border-box;
-	}
+
 
 	.link-list {
 		margin-top: 10px;
 		text-align: center;
 	}
-
-	li {
-		margin-bottom: 0.2em;
-	  }
 
 	p:has(+ ul) {
 	margin-bottom: 0.5em;
@@ -185,19 +173,45 @@ footer {
 li {
 	list-style: none;
 	position: relative; // anchors the star to its list item
-  }
+	margin-bottom: 0.2em;
+}
   
 li::before {
-content: "☆";
-position: absolute;
-left: -1.8em;  // distance from the text
-top: 0.42em;    // adjust to move up or down
-font-size: 0.6em;
+	content: "☆";
+	position: absolute;
+	left: -1.8em;  // distance from the text
+	top: 0.42em;    // adjust to move up or down
+	font-size: 0.6em;
 }
+
+// li::before {
+// 	$size: 0.6em;
+
+// 	content: "";
+// 	position: absolute;
+// 	left: -1.1em;
+// 	top: calc((1.25em - #{$size}) / 2); // centers on the first line
+// 	width: $size;
+// 	height: $size;
+// 	background-color: currentColor;
+// 	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2' d='M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7.1L12 17.5l-6.2 3.8 1.6-7.1L2 9.5l7.1-.6z'/%3E%3C/svg%3E") center / contain no-repeat;
+// 	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2' d='M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7.1L12 17.5l-6.2 3.8 1.6-7.1L2 9.5l7.1-.6z'/%3E%3C/svg%3E") center / contain no-repeat;
+// }
+
 
 .link-list .sep {
 	font-size: 0.5em;
 	margin: 0 0.3em;
 	vertical-align: middle;
 	top: -1.5em;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	line-height: 1.25;
+	gap: 14px;
+	width: min(560px, 90%);
+	margin: 0 auto;
+	box-sizing: border-box;
 }

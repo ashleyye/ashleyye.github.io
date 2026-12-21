@@ -120,21 +120,9 @@ footer {
   .tagline-container p {
     text-align: right; }
 
-  main {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.25;
-    gap: 14px;
-    width: min(560px, 90%);
-    margin: 0 auto;
-    box-sizing: border-box; }
-
   .link-list {
     margin-top: 10px;
     text-align: center; }
-
-  li {
-    margin-bottom: 0.2em; }
 
   p:has(+ ul) {
     margin-bottom: 0.5em; }
@@ -144,7 +132,8 @@ footer {
     margin-bottom: 0; } }
 li {
   list-style: none;
-  position: relative; }
+  position: relative;
+  margin-bottom: 0.2em; }
 
 li::before {
   content: "☆";
@@ -158,3 +147,12 @@ li::before {
   margin: 0 0.3em;
   vertical-align: middle;
   top: -1.5em; }
+
+main {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+  gap: 14px;
+  width: min(560px, 90%);
+  margin: 0 auto;
+  box-sizing: border-box; }
