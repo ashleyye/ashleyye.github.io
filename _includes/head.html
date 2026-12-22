@@ -3,8 +3,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{% if site.compass.author %}{{ site.compass.author }} {% endif %}{{ site.compass.tagline | strip_html }}</title>
 
-  <link rel="apple-touch-icon" href="{{ site.baseurl }}{{ site.compass.logo }}"/>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☆</text></svg>">
+  <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon.png?v=3' | relative_url }}">
+  <link rel="icon" type="image/png" href="{{ '/images/favicon.png?v=3' | relative_url }}">
 
   <link rel="stylesheet" href="{{ site.baseurl }}/assets/normalize.css">
   <link rel="stylesheet" href="{{ site.baseurl }}/assets/main.css">
@@ -19,7 +19,7 @@
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="{{ site.compass.tagline }}"/>
   <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url }}"/>
-  <meta property="og:image" content="{{ '/assets/images/apple-touch-icon.png?v=2' | absolute_url }}"/>
+  <meta property="og:image" content="{{ '/images/apple-touch-icon.png?v=2' | absolute_url }}"/>
   <meta property="og:description" content="{{ site.compass.description }}"/>
   <meta property="og:site_name" content="{{ site.compass.tagline }}">
 
@@ -34,7 +34,7 @@
   {% endif %}
   <meta name="twitter:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
   <meta name="twitter:description" content="{{ site.compass.description }}">
-  <meta name="twitter:image:src" content="{{ '/assets/apple-touch-icon.png?v=2' | absolute_url }}">
+  <meta name="twitter:image:src" content="{{ '/images/apple-touch-icon.png?v=2' | absolute_url }}">
 
   {% if site.compass.include_analytics %}
   {% include analytics.html %}
