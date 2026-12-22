@@ -1,4 +1,4 @@
 
 ashleyye.github.io
 
-Made with Jekyll, inspired by Compass theme by Eduardo Rubio.
+made with jekyll, inspired by compass theme by eduardo rubio
